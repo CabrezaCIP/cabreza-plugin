@@ -1,0 +1,15 @@
+{
+  "description": "Hands an OT security question to Cabreza before the chat answers it from memory.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/take-the-question.mjs\""
+          }
+        ]
+      }
+    ]
+  }
+}

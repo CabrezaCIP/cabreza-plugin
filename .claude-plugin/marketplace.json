@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "cabreza",
+  "description": "The unsponsored OT security knowledge bank, for Claude.",
+  "owner": {
+    "name": "Cabreza",
+    "url": "https://cabreza.com"
+  },
+  "plugins": [
+    {
+      "name": "cabreza",
+      "source": "./plugins/cabreza",
+      "displayName": "OT Security by Cabreza",
+      "description": "The unsponsored OT security knowledge bank, inside Claude. Read what a regulation or standard actually says, find out what binds your own operation, and get answers from the real document text instead of a chat window's memory. Then put 48 OT security specialists to work writing it up with you.",
+      "category": "knowledge",
+      "tags": [
+        "ot-security",
+        "critical-infrastructure",
+        "ics",
+        "scada",
+        "standards"
+      ]
+    }
+  ]
+}
