@@ -13,8 +13,8 @@
   "mcpServers": "./.mcp.json",
   "skills": "./skills",
   "interface": {
-    "logo": "../../assets/logo.png",
-    "composerIcon": "../../assets/composer-icon.png"
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/composer-icon.png"
   },
   "keywords": [
     "ot-security",
