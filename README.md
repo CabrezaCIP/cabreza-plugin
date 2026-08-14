@@ -104,7 +104,7 @@ demands a sign-in before it shows you a single tool.
 
 ```bash
 /plugin marketplace add CabrezaInc/cabreza-plugin
-/plugin install cabreza@cabreza
+/plugin install Cabreza@cabreza
 ```
 
 Reading is free and needs no account.
@@ -131,7 +131,7 @@ window supports it:
 | `flows` | Browse all 487 jobs |
 | `workspace` | See and switch workspace |
 
-In Claude Code each one is also a command: `/cabreza:learn`, `/cabreza:what-applies`, and so on.
+In Claude Code each one is also a command: `/Cabreza:learn`, `/Cabreza:what-applies`, and so on.
 
 **What has just happened.** Ask what is new, or ask about a vendor, a product or a CVE. The answer
 comes from the advisories, alerts and guidance the publishing bodies put out, each one with its source

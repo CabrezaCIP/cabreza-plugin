@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "cabreza",
+      "name": "Cabreza",
       "source": "./plugins/cabreza",
       "displayName": "OT Security by Cabreza",
       "description": "The unsponsored OT security knowledge bank, inside Claude. Read what a regulation or standard actually says, find out what binds your own operation, and get answers from the real document text instead of a chat window's memory. Then put 48 OT security specialists to work writing it up with you.",
