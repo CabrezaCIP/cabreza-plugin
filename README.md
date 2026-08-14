@@ -80,13 +80,25 @@ CabrezaInc/cabreza-plugin
 Then open Cabreza, go to its Connectors tab, click Connect, and click Add on the box that opens. It
 is already filled in. Skip that and the skills load but the knowledge bank stays shut.
 
-**ChatGPT**
+**ChatGPT, in the app**
 
 Settings, then Plugins. Click Add, then Add a marketplace. Paste the same name, click Add
 marketplace, then click Install beside Cabreza.
 
 If Add is missing, turn on Developer mode under Settings, Security and login. On a Team or Enterprise
 plan, your admin adds it.
+
+**ChatGPT, in the browser**
+
+The browser has no marketplace. Go to `chatgpt.com/plugins`, click the plus, name it Cabreza, and
+paste:
+
+```text
+https://mcp.cabreza.ai/plugin
+```
+
+Set Authentication to **Mixed**, tick the box, then click Create. Pick OAuth instead and ChatGPT
+demands a sign-in before it shows you a single tool.
 
 **Claude Code**
 
