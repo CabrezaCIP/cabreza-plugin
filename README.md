@@ -77,6 +77,9 @@ Settings, then Plugins. Click Add Marketplace, paste the name below, then click 
 CabrezaInc/cabreza-plugin
 ```
 
+Then open Cabreza, go to its Connectors tab, click Connect, and click Add on the box that opens. It
+is already filled in. Skip that and the skills load but the knowledge bank stays shut.
+
 **ChatGPT**
 
 Settings, then Plugins. Click Add, then Add a marketplace. Paste the same name, click Add

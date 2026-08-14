@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "cabreza": {
+    "Cabreza": {
       "type": "http",
       "url": "https://mcp.cabreza.ai/plugin"
     }
