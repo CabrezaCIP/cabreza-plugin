@@ -1,9 +1,18 @@
 # OT Security by Cabreza
 
-The dedicated OT security knowledge bank and agent for learners, tinkerers and industry
-professionals. Right inside ChatGPT and Claude with no sign up required.
+![Beta](https://img.shields.io/badge/status-beta-ff2d78)
+![Licence](https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-4a4a4a)
 
-Cabreza is the go-to plugin for authoritative, trusted OT security information to search, synthesize
+The plugin's own page: **[cabreza.com/plugin](https://cabreza.com/plugin)**. What it does, the
+install address, and prompts you can copy.
+
+**This is a beta.** It works, and it is in front of early users on purpose. Tools and answers will
+change while we learn what you actually ask it. Tell us what breaks.
+
+The open-source and dedicated OT security knowledge bank and agent for learners, tinkerers and
+industry professionals. Right inside ChatGPT and Claude with no sign up required.
+
+Cabreza is the only plugin for authoritative, trusted OT security information to search, synthesize
 and generate outputs directly from your chat.
 
 We built this plugin for those who want to learn OT security, build assessments, questionnaires and
@@ -15,17 +24,46 @@ intentionally avoid generic AI results. This is achieved through our toolset of 
 context, and document generation, which are connected to our trusted and authoritative knowledge
 bank.
 
-Try prompts like "Is OT security the same as IT cybersecurity?", "I need an OT security policy",
-"Create an OT security training program deck", "Research consequence informed engineering", "We need
-NERC-CIP compliance", "How can I better secure my water utility" or "Draft a pre-deployment checklist
-for [specific] OT security tool at my [specific] company."
-
 Dedicated OT security skills, tools, personas and knowledge that assist you where you work. That's
 what you get. If you already use Cabreza, this plugin extends your workflows and connects directly to
 your Cabreza workspace.
 
 No vendor pays to appear in the knowledge bank. If the honest answer is that a control needs no
 product at all, that is the answer you get.
+
+---
+
+## Try it with these
+
+Copy one, paste it into ChatGPT or Claude.
+
+```text
+Is OT security the same as IT cybersecurity?
+```
+
+```text
+I need an OT security policy
+```
+
+```text
+Create an OT security training program deck
+```
+
+```text
+Research consequence informed engineering
+```
+
+```text
+We need NERC-CIP compliance
+```
+
+```text
+How can I better secure my water utility
+```
+
+```text
+Draft a pre-deployment checklist for [specific] OT security tool at my [specific] company
+```
 
 ---
 
@@ -42,7 +80,7 @@ product at all, that is the answer you get.
 
 Add Cabreza from the plugin directory, or connect `https://mcp.cabreza.ai/plugin` directly.
 
-Reading is free and needs no account. Sign in only when you want to keep what you made.
+Reading is free and needs no account.
 
 ---
 
@@ -140,5 +178,6 @@ name.
 
 ---
 
-Cabreza is at [cabreza.com](https://cabreza.com). Licensed under
+The plugin's own page is [cabreza.com/plugin](https://cabreza.com/plugin). Cabreza is at
+[cabreza.com](https://cabreza.com). Licensed under
 [PolyForm Noncommercial 1.0.0](./LICENSE). Derivative works are welcome. Commercial use is not.
