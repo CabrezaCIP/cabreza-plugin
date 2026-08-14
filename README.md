@@ -25,7 +25,7 @@ it.
 **Claude**
 
 ```bash
-/plugin marketplace add CabrezaCIP/cabreza-plugin
+/plugin marketplace add CabrezaInc/cabreza-plugin
 /plugin install cabreza@cabreza
 ```
 
@@ -116,16 +116,18 @@ saved unless you say yes.
 
 ## Running it yourself
 
-You cannot, entirely. The skills, the hook and the manifests are here under Apache 2.0. The server
-they call is closed source, and a fork pointed at nothing returns nothing.
+You cannot, entirely. The skills, the hook and the manifests are here under PolyForm Noncommercial
+1.0.0. The server they call is closed source, and a fork pointed at nothing returns nothing.
 
-What a fork is good for: changing how the skills ask, adding a front door we did not think of, and
-sending it back. See [CONTRIBUTING](./CONTRIBUTING.md). Security reports go to the address in
-[SECURITY](./SECURITY.md).
+Change it, fork it, build on it, and share what you build. The one thing the licence does not allow
+is making money from it. What a fork is good for: changing how the skills ask, adding a front door
+we did not think of, and sending it back. See [CONTRIBUTING](./CONTRIBUTING.md). Security reports go
+to the address in [SECURITY](./SECURITY.md).
 
 "Cabreza" and the Cabreza logo are ours and are not covered by the licence. A fork must use its own
 name.
 
 ---
 
-Cabreza is at [cabreza.com](https://cabreza.com). Licensed under [Apache 2.0](./LICENSE).
+Cabreza is at [cabreza.com](https://cabreza.com). Licensed under
+[PolyForm Noncommercial 1.0.0](./LICENSE). Derivative works are welcome. Commercial use is not.

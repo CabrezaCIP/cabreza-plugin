@@ -9,8 +9,8 @@
     "url": "https://cabreza.com"
   },
   "homepage": "https://cabreza.com",
-  "repository": "https://github.com/CabrezaCIP/cabreza-plugin",
-  "license": "Apache-2.0",
+  "repository": "https://github.com/CabrezaInc/cabreza-plugin",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "keywords": [
     "ot-security",
     "critical-infrastructure",

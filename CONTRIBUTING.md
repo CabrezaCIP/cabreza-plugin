@@ -42,5 +42,5 @@ skill loads, whether the hook fires on your wording, and whether the instruction
 
 ## Licence
 
-Contributions are Apache 2.0, the same as the rest of the repository. By opening a pull request you
-agree your change ships under it.
+Contributions are PolyForm Noncommercial 1.0.0, the same as the rest of the repository. By opening a
+pull request you agree your change ships under it.
