@@ -78,11 +78,16 @@ Draft a pre-deployment checklist for [specific] OT security tool at my [specific
 
 **ChatGPT**
 
-Settings, then Plugins. Click Add, then Add MCP server. Name it Cabreza, choose Public endpoint, and
-paste `https://mcp.cabreza.ai/plugin`.
+Settings, then Plugins. Click Add, then Add a marketplace, and paste:
 
-If Add MCP server is missing, turn on Developer mode under Settings, Security and login. On a Team or
-Enterprise plan, your admin adds it.
+```text
+CabrezaInc/cabreza-plugin
+```
+
+That installs the skills and connects the server in one step.
+
+If Add is missing, turn on Developer mode under Settings, Security and login. On a Team or Enterprise
+plan, your admin adds it.
 
 Reading is free and needs no account.
 

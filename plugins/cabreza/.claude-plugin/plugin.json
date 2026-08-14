@@ -11,6 +11,7 @@
   "homepage": "https://cabreza.com/plugin",
   "repository": "https://github.com/CabrezaInc/cabreza-plugin",
   "license": "PolyForm-Noncommercial-1.0.0",
+  "mcpServers": "./.mcp.json",
   "keywords": [
     "ot-security",
     "critical-infrastructure",
