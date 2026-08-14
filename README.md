@@ -1,22 +1,31 @@
 # OT Security by Cabreza
 
-**The unsponsored OT security knowledge bank, inside your chat window.**
+The dedicated OT security knowledge bank and agent for learners, tinkerers and industry
+professionals. Right inside ChatGPT and Claude with no sign up required.
 
-Ask a chat window what NERC CIP-007 requires and it will tell you, instantly, from memory. Some of it
-will be right. Nobody in the conversation can tell which part.
+Cabreza is the go-to plugin for authoritative, trusted OT security information to search, synthesize
+and generate outputs directly from your chat.
 
-This plugin fixes that. It connects your chat window to the Cabreza Knowledge Base: the real text of
-the regulations, standards and frameworks that govern industrial operations. Ask what a requirement
-says and the answer comes from the document, with the requirement id it came from. Ask whether
-something applies to you and the answer comes from your sector and your jurisdiction, not from an
-average.
+We built this plugin for those who want to learn OT security, build assessments, questionnaires and
+training content. We help draft cited content for documentation, decks, messages and narratives for
+cyber security deliverables and fundamental best practices.
 
-No vendor pays to appear in the Knowledge Base. If the honest answer is that a control needs no
+Using Cabreza's agentic framework and guardrails, we deliver ICS, OT and CPS outputs that
+intentionally avoid generic AI results. This is achieved through our toolset of flows, personas,
+context, and document generation, which are connected to our trusted and authoritative knowledge
+bank.
+
+Try prompts like "Is OT security the same as IT cybersecurity?", "I need an OT security policy",
+"Create an OT security training program deck", "Research consequence informed engineering", "We need
+NERC-CIP compliance", "How can I better secure my water utility" or "Draft a pre-deployment checklist
+for [specific] OT security tool at my [specific] company."
+
+Dedicated OT security skills, tools, personas and knowledge that assist you where you work. That's
+what you get. If you already use Cabreza, this plugin extends your workflows and connects directly to
+your Cabreza workspace.
+
+No vendor pays to appear in the knowledge bank. If the honest answer is that a control needs no
 product at all, that is the answer you get.
-
-Then it does the work with you. 48 OT security specialists carry 487 jobs: a policy, a procedure, a
-training pack, a board deck, an assessment, a plan. The model writes it. Cabreza decides what goes in
-it.
 
 ---
 
@@ -107,6 +116,11 @@ The plugin talks to Cabreza's server, so what you send to a Cabreza tool reaches
 
 We record which tool ran and whether it worked. **We do not record the arguments**, which is where
 your situation and your draft text live. That is a property of the code, not a promise in a policy.
+
+One exception, and it is also in the code. If you ask for a job the plugin does not cover, we write
+down what you asked for, capped at 200 characters. That is the only way we learn what the knowledge
+bank is missing. It is written once, only when nothing matched, and it is tied to nothing else you
+typed.
 
 Your files never reach us. If a document is needed to answer something, the model reads it in your
 chat window and sends us the question, never the file. You choose what gets saved, and nothing is
