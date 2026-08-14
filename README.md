@@ -71,23 +71,26 @@ Draft a pre-deployment checklist for [specific] OT security tool at my [specific
 
 **Claude**
 
-```bash
-/plugin marketplace add CabrezaInc/cabreza-plugin
-/plugin install cabreza@cabreza
-```
-
-**ChatGPT**
-
-Settings, then Plugins. Click Add, then Add a marketplace, and paste:
+Settings, then Plugins. Click Add Marketplace, paste the name below, then click Sync.
 
 ```text
 CabrezaInc/cabreza-plugin
 ```
 
-That installs the skills and connects the server in one step.
+**ChatGPT**
+
+Settings, then Plugins. Click Add, then Add a marketplace. Paste the same name, click Add
+marketplace, then click Install beside Cabreza.
 
 If Add is missing, turn on Developer mode under Settings, Security and login. On a Team or Enterprise
 plan, your admin adds it.
+
+**Claude Code**
+
+```bash
+/plugin marketplace add CabrezaInc/cabreza-plugin
+/plugin install cabreza@cabreza
+```
 
 Reading is free and needs no account.
 
