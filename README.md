@@ -78,7 +78,11 @@ Draft a pre-deployment checklist for [specific] OT security tool at my [specific
 
 **ChatGPT**
 
-Add Cabreza from the plugin directory, or connect `https://mcp.cabreza.ai/plugin` directly.
+Settings, then Plugins. Click Add, then Add MCP server. Name it Cabreza, choose Public endpoint, and
+paste `https://mcp.cabreza.ai/plugin`.
+
+If Add MCP server is missing, turn on Developer mode under Settings, Security and login. On a Team or
+Enterprise plan, your admin adds it.
 
 Reading is free and needs no account.
 
