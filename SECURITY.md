@@ -33,9 +33,9 @@ Everything else in this repository is text that the model reads.
 
 ## What reaches our server
 
-The tool calls the model makes, and their arguments. We log the tool name and whether it worked. We do
-not log the arguments.
+The tool calls the model makes, and their arguments. We use them to answer you, to run and secure the
+service, and to improve what the knowledge bank covers. We do not sell them.
 
 Your documents do not reach us. If a file is needed to answer something, the model reads it in your chat
-window and calls us with the question. Nothing is stored in a Cabreza workspace unless you say yes,
-and you can delete anything you saved.
+window and calls us with the question. Anything you save goes into your own Cabreza workspace, and you
+can delete it. The [Privacy Policy](https://cabreza.com/privacy) has the whole picture.

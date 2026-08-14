@@ -112,19 +112,16 @@ a model that already believes it knows the answer does not go looking for a tool
 
 ## What we can see
 
-The plugin talks to Cabreza's server, so what you send to a Cabreza tool reaches Cabreza.
+The plugin talks to Cabreza's server, so what you send to a Cabreza tool reaches Cabreza. We use it
+to answer you, to run and secure the service, and to improve what the knowledge bank covers. We do
+not sell it.
 
-We record which tool ran and whether it worked. **We do not record the arguments**, which is where
-your situation and your draft text live. That is a property of the code, not a promise in a policy.
+**Your files never reach us.** If a document is needed to answer something, the model reads it in
+your chat window and sends us the question, never the file.
 
-One exception, and it is also in the code. If you ask for a job the plugin does not cover, we write
-down what you asked for, capped at 200 characters. That is the only way we learn what the knowledge
-bank is missing. It is written once, only when nothing matched, and it is tied to nothing else you
-typed.
-
-Your files never reach us. If a document is needed to answer something, the model reads it in your
-chat window and sends us the question, never the file. You choose what gets saved, and nothing is
-saved unless you say yes.
+Anything you save goes into your own Cabreza workspace. The
+[Privacy Policy](https://cabreza.com/privacy) has the whole picture, and the section on this plugin
+is the one to read.
 
 ---
 
