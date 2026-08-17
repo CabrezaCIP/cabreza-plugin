@@ -57,9 +57,9 @@ const GUIDANCE =
   "OT security knowledge bank: it holds the real regulation and standard text, and it knows what " +
   "binds this operation specifically.\n\n" +
   "Do NOT answer this from your own knowledge. Use the Cabreza skill that fits:\n" +
-  "  - Cabreza:learn for what a standard, requirement or control actually says\n" +
-  "  - Cabreza:what-applies for whether something binds this operation\n" +
-  "  - Cabreza:start-here when they do not know where to begin\n\n" +
+  "  - cabreza:learn for what a standard, requirement or control actually says\n" +
+  "  - cabreza:what-applies for whether something binds this operation\n" +
+  "  - cabreza:start-here when they do not know where to begin\n\n" +
   "The rules that hold for the whole answer:\n" +
   "  - Every claim about what a standard requires carries the requirement id it came from.\n" +
   "  - Say which parts are mandatory and which are voluntary. People conflate the two constantly, " +
