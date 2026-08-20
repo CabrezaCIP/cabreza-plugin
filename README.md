@@ -10,7 +10,7 @@ install address, and prompts you can copy.
 change while we learn what you actually ask it. Tell us what breaks.
 
 The open-source and dedicated OT security knowledge bank and agent for learners, tinkerers and
-industry professionals. Right inside ChatGPT and Claude with no sign up required.
+industry professionals. Right inside ChatGPT and Claude — free to use with an email; verify it only to save context.
 
 Cabreza is the only plugin for authoritative, trusted OT security information to search, synthesize
 and generate outputs directly from your chat.
@@ -107,7 +107,7 @@ demands a sign-in before it shows you a single tool.
 /plugin install cabreza@cabreza
 ```
 
-Reading is free and needs no account.
+Reading is free and needs no account. Saving a draft needs an email, and verifying it keeps the context.
 
 ---
 

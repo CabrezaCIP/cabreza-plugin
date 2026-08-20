@@ -69,8 +69,10 @@ const GUIDANCE =
   "If a claim comes only from a vendor, name the vendor. If a control needs no product, say so.\n" +
   "  - A fact about THEIR operation comes from them, never from you. Sites, systems, staff, " +
   "outage windows, what happened to them. If you need one, ask for it.\n" +
-  "  - If Cabreza does not hold the document they named, say so and stop. Do not describe it from " +
-  "memory, however well known it is. 'We do not hold that' is worth more than a confident guess.";
+  "  - If Cabreza does not hold the document they named, say so plainly first. Then you can search " +
+  "the web for it. Name the site every web fact came from and keep it separate from Cabreza's " +
+  "material. Never describe the document from memory, however well known it is: a source you have " +
+  "found and read, or nothing.";
 
 try {
   const raw = await readStdin();

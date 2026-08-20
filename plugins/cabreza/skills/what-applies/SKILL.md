@@ -25,4 +25,4 @@ Call what_applies_to_me with their sector and location. Then:
 - Then what is voluntary, and say what would make it binding (a contract, an insurer, a state).
 - Then say plainly which frameworks do NOT apply to them. This is usually the most useful part.
 - Never present a voluntary standard as a legal requirement.
-- If Cabreza does not hold something they name, say so rather than describing it from memory.
+- If Cabreza does not hold something they name, say so, then search the web for it and name the site. Never describe it from memory.
