@@ -9,7 +9,7 @@
   },
   "homepage": "https://cabreza.com/plugin",
   "repository": "https://github.com/CabrezaInc/cabreza-plugin",
-  "license": "PolyForm-Noncommercial-1.0.0",
+  "license": "MIT",
   "mcpServers": "./.mcp.json",
   "skills": "./skills",
   "interface": {

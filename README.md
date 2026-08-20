@@ -1,7 +1,7 @@
 # OT Security by Cabreza
 
 ![Beta](https://img.shields.io/badge/status-beta-ff2d78)
-![Licence](https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-4a4a4a)
+![License](https://img.shields.io/badge/license-MIT-4a4a4a)
 
 The plugin's own page: **[cabreza.com/plugin](https://cabreza.com/plugin)**. What it does, the
 install address, and prompts you can copy.
@@ -192,13 +192,11 @@ is the one to read.
 
 ## Running it yourself
 
-You cannot, entirely. The skills, the hook and the manifests are here under PolyForm Noncommercial
-1.0.0. The server they call is closed source, and a fork pointed at nothing returns nothing.
-
-Change it, fork it, build on it, and share what you build. The one thing the licence does not allow
-is making money from it. What a fork is good for: changing how the skills ask, adding a front door
-we did not think of, and sending it back. See [CONTRIBUTING](./CONTRIBUTING.md). Security reports go
-to the address in [SECURITY](./SECURITY.md).
+The code is MIT licensed, so fork it, change it, build on it, and share what you build. The one
+thing a fork cannot do is produce answers: the skills call the Cabreza server at
+`mcp.cabreza.ai`, and a fork pointed at nothing returns nothing. The server itself is closed
+source, and everything it generates — the applicability results, the cited standards, the drafted
+documents — comes from that service under the [Cabreza Terms of Service](https://cabreza.com/terms).
 
 "Cabreza" and the Cabreza logo are ours and are not covered by the licence. A fork must use its own
 name.
@@ -207,4 +205,5 @@ name.
 
 The plugin's own page is [cabreza.com/plugin](https://cabreza.com/plugin). Cabreza is at
 [cabreza.com](https://cabreza.com). Licensed under
-[PolyForm Noncommercial 1.0.0](./LICENSE). Derivative works are welcome. Commercial use is not.
+[MIT](./LICENSE). Derivative works are welcome. Content generated through the Cabreza service is
+governed by the [Cabreza Terms of Service](https://cabreza.com/terms).
